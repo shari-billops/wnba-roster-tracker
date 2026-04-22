@@ -1,0 +1,16 @@
+{
+  "name": "wnba-roster-watch",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx wnba-roster-watch.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.51.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.4.0"
+  }
+}
