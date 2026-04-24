@@ -1,10 +1,12 @@
 # WNBA Roster Watch
 
-A command-line tool that uses Claude as an AI analyst to answer natural-language questions about WNBA training camp roster moves — cuts, waivers, signings, and trades.
+Here is a learning project, built and prompted with Claude Code.  It is a command-line tool that uses Claude as an AI analyst to answer natural-language questions about WNBA training camp roster moves — cuts, waivers, signings, and trades.
 
+Very much WIP -- just getting it stood up in Typescript;  Will layer the React UI on top of it.
 ---
 
 ## How It Works
+I wanted to understand how the Anthropic client answers questions.
 
 ### The Big Picture
 
